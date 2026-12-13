@@ -17,8 +17,9 @@ for the BRUNATA-METRONA Munich BRUdirekt portal.
 ## Installation
 
 1. Back up Home Assistant and the current add-on configuration.
-2. Install the local `brunata_fetcher` add-on or use a published fork repository
-   after its repository metadata has been updated. Rebuild an existing local
+2. Add `https://github.com/Elenjen/brunata-fetcher-ha-addon` to the HA add-on
+   store and install Brunata Fetcher, or install the local `brunata_fetcher`
+   folder. Rebuild an existing local
    add-on after replacing its source files; a restart alone does not update code.
 3. Set portal credentials in the add-on options, enable `fetch_history`, select
    supported energy types and keep a 24-hour scan interval. Empty advanced MQTT
